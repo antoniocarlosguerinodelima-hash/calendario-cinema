@@ -219,6 +219,12 @@ def main():
             print(f"AVISO: fonte {label} indisponível: {err}")
     if successes == 0:
         raise RuntimeError("Fontes sem dados: mantida a versão anterior.")
+    # Data anunciada pela UCI em 25/11/2026; preservar UID existente.
+    key = normal("Behemoth! Uma Vida Composta em Peças")
+    if key in items and items[key]["date"] == dt.date(2026, 12, 3):
+        items[key]["date"] = dt.date(2026, 12, 10)
+        items[key]["networks"].add("UCI")
+        items[key]["origin"] = "Site oficial UCI — em breve (25/11/2026)"
     contents = build(items)
     FILE.write_text(contents, encoding="utf-8", newline="")
     print(f"Calendário atualizado: {len(items)} filmes; até 31/12/2028.")
