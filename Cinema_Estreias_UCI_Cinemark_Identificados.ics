@@ -683,9 +683,9 @@ DTEND;VALUE=DATE:20261127
 SUMMARY:Enfeitiçadas: Bem-vindos a Hexe — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -737,9 +737,9 @@ DTEND;VALUE=DATE:20261127
 SUMMARY:O Intruso — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -755,9 +755,9 @@ DTEND;VALUE=DATE:20261127
 SUMMARY:Pecadora — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -827,9 +827,9 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:A Escolha Perfeita 2 — UCI
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
  ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
- nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
- mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
- reve
+ nOrigem: Base inicial — previsão brasileira\nUCI: https://ucicinemas.co
+ m.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?m
+ enu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -845,9 +845,9 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:Spartacus — UCI
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
  ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
- nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
- mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
- reve
+ nOrigem: Base inicial — previsão brasileira\nUCI: https://ucicinemas.co
+ m.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?m
+ enu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -871,24 +871,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: A Última Entrega
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:83c47eee1365c67e978df1ec@estreias-cinema.local
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Behemoth! Uma Vida Composta em Peças — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Estreia em 7 dias: Behemoth! Uma Vida Composta em Peças
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1087,6 +1069,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: A Paixão de Cristo (Relançamento)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83c47eee1365c67e978df1ec@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Behemoth! Uma Vida Composta em Peças — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Behemoth! Uma Vida Composta em Peças
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
