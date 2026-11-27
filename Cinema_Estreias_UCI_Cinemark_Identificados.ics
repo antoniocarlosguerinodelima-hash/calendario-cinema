@@ -968,12 +968,12 @@ UID:1b911c5807c9f415f29014e6@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Noite Ainda Mais Infeliz — UCI
-DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
- ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
- nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
- mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
- reve
+SUMMARY:Noite Ainda Mais Infeliz — UCI + Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
+ emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
+ nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
+ .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
+ /?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1051,6 +1051,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Psicopata Vitoriana
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:53d5dac353a8c5fb8fd56314@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Viver é Melhor que Sonhar — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — https://ucicinemas.com.br/filmes/venda_antec
+ ipada\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemar
+ k: https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Viver é Melhor que Sonhar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1148,12 +1166,12 @@ UID:bab992ec1176344958f9a120@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Vingadores: Doutor Destino — Cinemark
-DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: Cinemark\
- nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirma
- das.\nOrigem: Base inicial — previsão brasileira\nUCI: https://ucicinem
- as.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.
- br/?menu=em_breve
+SUMMARY:Vingadores: Doutor Destino — UCI + Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
+ emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
+ nfirmadas.\nOrigem: Site oficial UCI — https://ucicinemas.com.br/filmes/
+ venda_antecipada\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancament
+ os\nCinemark: https://www.cinemark.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
