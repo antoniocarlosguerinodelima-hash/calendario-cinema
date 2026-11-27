@@ -225,6 +225,10 @@ def main():
         items[key]["date"] = dt.date(2026, 12, 10)
         items[key]["networks"].add("UCI")
         items[key]["origin"] = "Site oficial UCI — em breve (25/11/2026)"
+    # Datas e pré-vendas verificadas no site oficial UCI em 27/11/2026.
+    for title, day in [("Viver é Melhor que Sonhar", dt.date(2026, 12, 3)),
+                       ("Vingadores: Doutor Destino", dt.date(2026, 12, 16))]:
+        upsert(items, title, day, "UCI", "Site oficial UCI — https://ucicinemas.com.br/filmes/venda_antecipada")
     contents = build(items)
     FILE.write_text(contents, encoding="utf-8", newline="")
     print(f"Calendário atualizado: {len(items)} filmes; até 31/12/2028.")
