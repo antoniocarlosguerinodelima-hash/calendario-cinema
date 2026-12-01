@@ -192,6 +192,8 @@ def confirmed_distributor_releases(items):
     # Estreias brasileiras publicadas no Portal Exibidor.
     # Registro como previsão nacional, sem alegar confirmação nas redes/unidades.
     for title, day, source in [
+        ("Amadeo e o Hipotético Mundo Novo", dt.date(2026, 12, 3),
+         "https://www.guairanews.com/2026/11/30/amadeo-hipotetico-mundo-novo-animacao-brasileira-estreia/"),
         ("O Projeto", dt.date(2026, 11, 19),
          "https://www.exibidor.com.br/filme/17151/o-projeto.html"),
         ("As Novas Desventuras de Cliff Booth", dt.date(2026, 11, 25),
@@ -200,7 +202,7 @@ def confirmed_distributor_releases(items):
         key = normal(title)
         if key not in items:
             items[key] = dict(title=title, date=day, uid=None,
-                              networks=set(), origin="Portal Exibidor: " + source)
+                              networks=set(), origin="Fonte de estreia brasileira: " + source)
 
 
 def main():
