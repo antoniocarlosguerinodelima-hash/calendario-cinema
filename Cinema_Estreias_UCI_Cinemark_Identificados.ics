@@ -1112,12 +1112,12 @@ UID:83c47eee1365c67e978df1ec@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Behemoth! Uma Vida Composta em Peças — UCI
-DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
- ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
- nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
- mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
- reve
+SUMMARY:Behemoth! Uma Vida Composta em Peças — UCI + Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
+ emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
+ nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
+ .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
+ /?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1360,6 +1360,24 @@ DESCRIPTION:Estreia em 7 dias: Filhos de Sangue e Osso
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:769317e9d4af3f07fb49b02f@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Asterix: O Reino Da Nubia — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Asterix: O Reino Da Nubia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cb939cec07b8828ebefd576a@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270121
@@ -1385,9 +1403,9 @@ DTEND;VALUE=DATE:20270122
 SUMMARY:Nosso Lar 3 — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1411,6 +1429,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Nosso Lar 3: Vida Eterna
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81d7a68f021767d788a5c29b@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:A Era do Gelo: Mundo de Lava — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: A Era do Gelo: Mundo de Lava
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1483,24 +1519,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Witch on the Holy Night: O Filme
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:81d7a68f021767d788a5c29b@estreias-cinema.local
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:A Era do Gelo: Mundo de Lava — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Estreia em 7 dias: A Era do Gelo: Mundo de Lava
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1688,12 +1706,12 @@ UID:e9eb5a25c285ae0a11797b86@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Gatto — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
+SUMMARY:Gatto — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
