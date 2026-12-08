@@ -1094,17 +1094,37 @@ UID:5fa9b7c6881ac0157e7d87fd@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:A Paixão de Cristo (Relançamento) — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
+SUMMARY:A Paixão de Cristo (Relançamento) — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinem
+ as-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/
+ \nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: ht
+ tps://www.cinemark.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: A Paixão de Cristo (Relançamento)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e15fc605395be0adc1f6234@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Antes do Amanhecer — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinem
+ as-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/
+ \nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: ht
+ tps://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Antes do Amanhecer
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1126,6 +1146,25 @@ DESCRIPTION:Estreia em 7 dias: Behemoth! Uma Vida Composta em Peças
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ca03f11e7892513c294cbe72@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Diário de uma Paixão — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinem
+ as-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/
+ \nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: ht
+ tps://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Diário de uma Paixão
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:4419cd569ca11b4b4057a221@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261210
@@ -1144,16 +1183,55 @@ DESCRIPTION:Estreia em 7 dias: La Vita Va Così
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:9734b5d87bccdcac8c47fc2e@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:O Amor Não Tira Férias — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinem
+ as-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/
+ \nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: ht
+ tps://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: O Amor Não Tira Férias
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:92c7aec7c90cb50031da5c52@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:One Piece: Aventura em Dobro — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinem
+ as-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/
+ \nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: ht
+ tps://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: One Piece: Aventura em Dobro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:376990833c24296f737bcd91@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Shrek (25º Aniversário) — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
+SUMMARY:Shrek (25º Aniversário) — UCI + Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
+ emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
+ nfirmadas.\nOrigem: Calendário UCI: https://riooba.com.br/noticias/evento
+ s/uci-cinemas-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes
+ -classicos/\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nC
+ inemark: https://www.cinemark.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
