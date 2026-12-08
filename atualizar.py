@@ -231,6 +231,14 @@ def main():
     for title, day in [("Viver é Melhor que Sonhar", dt.date(2026, 12, 3)),
                        ("Vingadores: Doutor Destino", dt.date(2026, 12, 16))]:
         upsert(items, title, day, "UCI", "Site oficial UCI — https://ucicinemas.com.br/filmes/venda_antecipada")
+    # Relançamentos e estreia anunciados pela UCI em dezembro de 2026.
+    for title in ["Shrek (25º Aniversário)", "A Paixão de Cristo (Relançamento)",
+                  "O Amor Não Tira Férias", "Diário de uma Paixão",
+                  "Antes do Amanhecer", "One Piece: Aventura em Dobro"]:
+        upsert(items, title, dt.date(2026, 12, 10), "UCI",
+               "Calendário UCI: https://riooba.com.br/noticias/eventos/uci-cinemas-anuncia-calendario-de-dezembro-com-grandes-estreias-e-filmes-classicos/")
+    upsert(items, "Shrek (25º Aniversário)", dt.date(2026, 12, 10), "Cinemark",
+           "Programação Cinemark Mooca: https://cineya.lat/br/pelicula/shrek-25o-aniversario/")
     contents = build(items)
     FILE.write_text(contents, encoding="utf-8", newline="")
     print(f"Calendário atualizado: {len(items)} filmes; até 31/12/2028.")
