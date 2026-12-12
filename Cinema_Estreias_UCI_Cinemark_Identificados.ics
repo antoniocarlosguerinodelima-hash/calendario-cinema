@@ -1406,43 +1406,7 @@ UID:948ae509af3554230d62ec48@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:A Bola Preta — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Estreia em 7 dias: A Bola Preta
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7417a4c2980851c15c30b575@estreias-cinema.local
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Filhos de Sangue e Osso — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Estreia em 7 dias: Filhos de Sangue e Osso
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:769317e9d4af3f07fb49b02f@estreias-cinema.local
-DTSTAMP:20261105T120000Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Asterix: O Reino Da Nubia — UCI
+SUMMARY:A Bola Preta — UCI
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
  ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
  nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
@@ -1452,7 +1416,43 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Estreia em 7 dias: Asterix: O Reino Da Nubia
+DESCRIPTION:Estreia em 7 dias: A Bola Preta
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bb46cad776e1513a3ebf6cb@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Beekeeper 2 - Sem Perdão — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Beekeeper 2 - Sem Perdão
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7417a4c2980851c15c30b575@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Filhos de Sangue e Osso — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Filhos de Sangue e Osso
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1622,12 +1622,12 @@ UID:7ed950724a8d38be03cef9ad@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Fjord — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
+SUMMARY:Fjord — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1654,6 +1654,24 @@ DESCRIPTION:Estreia em 7 dias: Vestígios
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:7d310630e7f426d4adcfe949@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:As Crônicas De Nárnia: O Sobrinho Do Mago — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: As Crônicas De Nárnia: O Sobrinho Do Mago
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eec40bc128aaa13b42066a5c@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270211
@@ -1669,6 +1687,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Nárnia: O Sobrinho do Mago
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:769317e9d4af3f07fb49b02f@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Asterix: O Reino Da Nubia — UCI
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
+ ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
+ nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
+ mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
+ reve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Asterix: O Reino Da Nubia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
