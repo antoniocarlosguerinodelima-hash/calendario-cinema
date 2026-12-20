@@ -189,6 +189,21 @@ def confirmed_distributor_releases(items):
     else:
         items[key]["networks"].add("Cinemark")
 
+    # Grade nacional verificada em 20/12/2026; preservar UID se já existir.
+    for title, day in [
+        ("Intervenção", dt.date(2026, 12, 17)),
+        ("Filhas da Noite", dt.date(2026, 12, 17)),
+        ("Victor, Como Hugo", dt.date(2026, 12, 24)),
+        ("Covarde", dt.date(2026, 12, 31)),
+        ("A Margem do Rio", dt.date(2027, 1, 7)),
+        ("As Provadoras de Hitler", dt.date(2027, 1, 7)),
+        ("River: Morte Sem Rosto", dt.date(2027, 1, 14)),
+    ]:
+        key = normal(title)
+        if key not in items:
+            items[key] = dict(title=title, date=day, uid=None, networks=set(),
+                              origin="Portal Exibidor: https://www.exibidor.com.br/grade")
+
     # Estreias brasileiras publicadas no Portal Exibidor.
     # Registro como previsão nacional, sem alegar confirmação nas redes/unidades.
     for title, day, source in [
