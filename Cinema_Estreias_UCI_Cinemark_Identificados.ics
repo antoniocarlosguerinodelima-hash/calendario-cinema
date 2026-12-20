@@ -1294,6 +1294,42 @@ DESCRIPTION:Estreia em 7 dias: Duna - Parte 3
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2af3d7708de337c263df4442@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Filhas da Noite — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Filhas da Noite
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c69321063b5280f13922ee3@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Intervenção — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Intervenção
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:12248539e75717fdf5b2cc2a@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261217
@@ -1309,6 +1345,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Malu Tatu
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:db723be7b79d52c96a826720@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Victor\, Como Hugo — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Victor\, Como Hugo
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1345,6 +1399,60 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Angry Birds 3: O Filme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee4ca448f10e701bac5db6b2@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Covarde — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: Covarde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da54f0441e3ced505cbc847a@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:A Margem do Rio — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: A Margem do Rio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c50a1a3f98bcd0be69ce5899@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:As Provadoras de Hitler — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: As Provadoras de Hitler
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1453,6 +1561,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
 DESCRIPTION:Estreia em 7 dias: Filhos de Sangue e Osso
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:735c14976016cd07bf29a472@estreias-cinema.local
+DTSTAMP:20261105T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:River: Morte Sem Rosto — BR (previsto)
+DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
+ I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
+ não confirmadas.\nOrigem: Portal Exibidor: https://www.exibidor.com.br/gr
+ ade\nUCI: https://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark:
+  https://www.cinemark.com.br/?menu=em_breve
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Estreia em 7 dias: River: Morte Sem Rosto
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
