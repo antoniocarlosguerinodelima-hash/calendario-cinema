@@ -1391,9 +1391,9 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Angry Birds 3: O Filme — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1406,12 +1406,12 @@ UID:ee4ca448f10e701bac5db6b2@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Covarde — BR (previsto)
-DESCRIPTION:Estreia prevista para o Brasil.\nSem confirmação nas redes UC
- I e Cinemark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda 
- não confirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: htt
- ps://ucicinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.
- cinemark.com.br/?menu=em_breve
+SUMMARY:Covarde — Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: Cinemark\
+ nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirma
+ das.\nOrigem: Base inicial — previsão brasileira\nUCI: https://ucicinem
+ as.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.
+ br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1460,12 +1460,12 @@ UID:1139ba29431bce6b49e72d4f@estreias-cinema.local
 DTSTAMP:20261105T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Jumanji: Mundo Real — UCI
-DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\nSess
- ões no UCI Anália Franco e Cinemark Mooca Plaza ainda não confirmadas.\
- nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas.com.br/Fil
- mes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br/?menu=em_b
- reve
+SUMMARY:Jumanji: Mundo Real — UCI + Cinemark
+DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
+ emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
+ nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
+ .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
+ /?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1499,9 +1499,9 @@ DTEND;VALUE=DATE:20270108
 SUMMARY:Tigre de Papel — UCI + Cinemark
 DESCRIPTION:Estreia prevista para o Brasil.\nAnunciado nas redes: UCI\, Cin
  emark\nSessões no UCI Anália Franco e Cinemark Mooca Plaza ainda não co
- nfirmadas.\nOrigem: Site oficial UCI — em breve\nUCI: https://ucicinemas
- .com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemark.com.br
- /?menu=em_breve
+ nfirmadas.\nOrigem: Base inicial — previsão brasileira\nUCI: https://uc
+ icinemas.com.br/Filmes/proximos_lancamentos\nCinemark: https://www.cinemar
+ k.com.br/?menu=em_breve
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
